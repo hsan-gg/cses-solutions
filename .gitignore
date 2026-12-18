@@ -1,7 +1,7 @@
-# Compiled binaries: only sources, docs and the license are tracked
+# Compiled binaries: only sources, docs and CI config are tracked
 *
 !*/
 !*.cpp
 !*.md
-!LICENSE
+!*.yml
 !.gitignore

@@ -1,0 +1,5 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  cpp:
+    uses: hsan-gg/.github/.github/workflows/cpp.yml@main
