@@ -1,0 +1,7 @@
+# Compiled binaries: only sources, docs and the license are tracked
+*
+!*/
+!*.cpp
+!*.md
+!LICENSE
+!.gitignore
