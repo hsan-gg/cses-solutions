@@ -18,6 +18,3 @@ Each folder has a `template.cpp` that new solutions start from.
 g++ -O2 -std=c++17 -o solution introductory/weird_algorithm.cpp
 ./solution < input.txt
 ```
-
-## License
-[MIT](LICENSE)
